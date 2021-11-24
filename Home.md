@@ -2,10 +2,10 @@
 Tudengileht jaguneb alateemade järgi vastavalt kolmeks alamleheks.
 
 * **Korrutatama Kiputatavad Küsimised (KKK)**
-Toob välja levinumad tudengite küsimused elust enesest ning annab neile vastuseid.
+toob välja levinumad tudengite küsimused elust enesest ning annab neile vastuseid.
 
 * **Materjalid**
-Sisaldab kasulikke õpimaterjale, rakendusi ja muid õppimist toetavaid abivahendeid.
+sisaldab kasulikke õpimaterjale, rakendusi ja muid õppimist toetavaid abivahendeid.
 
 * **Vaese Tudengi Abiraamat (VTA)**
-Jagab erinevaid võimalusi ja nippe rahakotisõbralikumaks eluviisiks tudengina.
+jagab erinevaid võimalusi ja nippe rahakotisõbralikumaks eluviisiks tudengina.
